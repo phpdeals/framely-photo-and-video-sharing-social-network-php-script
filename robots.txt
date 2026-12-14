@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/framely-photo-and-video-sharing-social-network-php-script/sitemap.xml
